@@ -1,6 +1,6 @@
 # 2026:
 ### 2026-12: = 午㋋ 
-- 2026-12-03: confirm late 'contributions' update
+- 2026-12-03: confirm 'contributions' update (does not include GISTS)
 
 ### 2026-11: = 午㋊ 
 ### 2026-11..."
