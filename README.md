@@ -1,6 +1,9 @@
 # 2026:
 ### 2026-12: = 午㋋ 
-- 2026-12-03: confirm 'contributions' update (does not include GISTS)
+- 2026-12-03: 
+  - noted: 
+    - 'contributions' update (apparently does not include GISTS)
+    - https://github.com/OfficialCodeVoyage
 
 ### 2026-11: = 午㋊ 
 ### 2026-11..."
