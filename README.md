@@ -1,8 +1,7 @@
 # 2026:
 
-#### 2026-12-04: ...
-
 ### 2026-12: = 午㋋ 
+- 2026-12-04: ...
 - 2026-12-03: 
   - noted: 
     - 'contributions' update (apparently does not include GISTS)
