@@ -1,7 +1,7 @@
 # 2026:
 
 ### 2026-12: = 午㋋ 
-- 2026-12-04: ...
+- 2026-12-04: http://127.0.0.1:8080/#LinkedIn ...
 - 2026-12-03: 
   - noted: 
     - 'contributions' update (apparently does not include GISTS)
