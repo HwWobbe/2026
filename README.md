@@ -1,6 +1,7 @@
 # 2026:
 
 ### 2026-12: = 午㋋ 
+- 2026-12-21: gDocs2027 initiated
 - 2026-12-19: another StackReview is needed
 - 2026-12-14: pulse
 - 2026-12-04: http://127.0.0.1:8080/#LinkedIn ...
